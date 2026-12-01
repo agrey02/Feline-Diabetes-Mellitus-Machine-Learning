@@ -1,0 +1,2 @@
+training_silhouette,test_silhouette,mean_training_distance,mean_test_distance,negative_test_silhouette_fraction
+0.37012449838087896,0.37012449838087896,1.8216259604227052,1.6179006170565973,0.08126410835214447
