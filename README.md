@@ -1,7 +1,7 @@
 ## Machine Learning for Blood Glucose Prediction and Control in Feline Diabetes Mellitus
 
 #### Overview
-This project uses at-home blood glucose testing data collected from owners of diabetic cats in order to analyze how bloog glucose (BG) levels fluctuate throughout the effective timeline of an administered dose of insulin (12 hour cycle).
+This project uses at-home blood glucose testing data collected from owners of diabetic cats in order to analyze how blood glucose (BG) levels fluctuate throughout the effective timeline of an administered dose of insulin (12 hour cycle).
 
 #### Goal 
 Develop a deeper understanding of BG behavior and trends, as well as gain more insight into predicting BG levels for future cycles using two models:
